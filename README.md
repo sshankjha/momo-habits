@@ -28,6 +28,14 @@ Fitness         6 times per 7 days
 
 Swift, SwiftUI and SwiftData. It will require iOS 26 or later.
 
+## How changes are reviewed
+
+Three Claude reviewers [check every pull request](.github/workflows/review.yml) that isn't a draft:
+
+- **First impression** reads the front page as a new visitor.
+- **Engineering** looks for bugs, missing tests and needless complexity, and checks that the pull request's description matches the change.
+- **Docs in sync** checks that the documents and the code agree.
+
 ## More
 
 - [Requirements and roadmap](docs/requirements.md)
