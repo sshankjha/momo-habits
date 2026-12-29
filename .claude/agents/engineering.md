@@ -40,7 +40,7 @@ Pass a change that clearly makes the code better, even if it isn't perfect.
 - A change to saved data adds a new schema version and a migration. A schema version that has been released never changes.
 
 **Private information and security**
-- No passwords, tokens, keys or signing files, and no personal details such as private email addresses, phone numbers, home folder paths or real habit data. Check code, tests, sample data, screenshots, comments, the description and every commit in the pull request, because removing something in a later commit leaves it in the history.
+- No passwords, tokens, keys or signing files, and no personal details such as private email addresses, phone numbers, home folder paths or real habit data. Check code, tests, sample data, screenshots, comments, the description and every commit in the pull request, because removing something in a later commit leaves it in the history. The final diff hides those, so read each commit with `git log -p <base>..<head>`.
 - The app doesn't log habit data or send it off the phone, unless `docs/requirements.md` says so.
 - Workflows don't expose secrets or get more permissions than they need.
 - Public details are fine, such as the owner's GitHub name and no-reply addresses.
