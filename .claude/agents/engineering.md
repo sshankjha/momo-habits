@@ -50,7 +50,7 @@ Pass a change that clearly makes the code better, even if it isn't perfect.
 - The title and description match the change. They become the commit message on `main`, so later readers rely on them.
 - Everything they claim is in the change.
 - They mention every important change: app behavior, saved data, dependencies, and the checks or their permissions.
-- Skip this when there is no pull request.
+- Skip this when you weren't given a title and description.
 
 ## What blocks a merge
 
