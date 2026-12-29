@@ -30,7 +30,7 @@ Swift, SwiftUI and SwiftData. It will require iOS 26 or later.
 
 ## How changes are reviewed
 
-Four Claude reviewers [check every pull request](.github/workflows/review.yml) that isn't a draft:
+Three Claude reviewers [check every pull request](.github/workflows/review.yml) that isn't a draft:
 
 - **First impression** reads the front page as a new visitor.
 - **Engineering** looks for bugs, missing tests and needless complexity.
