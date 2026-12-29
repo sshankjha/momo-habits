@@ -36,6 +36,8 @@ Three Claude reviewers [check every pull request](.github/workflows/review.yml) 
 - **Engineering** looks for bugs, missing tests, needless complexity, private information and security problems, and checks that the pull request's description matches the change.
 - **Docs in sync** checks that the documents and the code agree.
 
+To run them on your own changes first, use `/run-pr-agents` in Claude Code.
+
 ## More
 
 - [Requirements and roadmap](docs/requirements.md)

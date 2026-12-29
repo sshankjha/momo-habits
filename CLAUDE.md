@@ -27,6 +27,11 @@ Read `docs/requirements.md` before changing how habits behave. If it is unclear 
 - When a change alters behavior, update the docs in the same pull request.
 - Use the words in `GLOSSARY.md` for names in code and for text in the app.
 
+## Pull requests
+
+- Run `/run-pr-agents` before opening a pull request, and fix what blocks.
+- Mention every important change in the description. It becomes the commit message on `main`.
+
 ## Licensing
 
 - Never copy code from Loop Habit Tracker. It is GPL-3.0 and this repo is Apache 2.0.
