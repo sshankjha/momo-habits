@@ -64,6 +64,15 @@ jobs:
             --allowedTools "Read,Grep,Glob,Bash(git diff:*),Bash(git log:*),Bash(git show:*)"
             --json-schema '{"type":"object","additionalProperties":false,"required":["summary","findings"],"properties":{"summary":{"type":"string"},"findings":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["blocking","file","problem"],"properties":{"blocking":{"type":"boolean"},"file":{"type":"string"},"line":{"type":"integer"},"problem":{"type":"string"},"fix":{"type":"string"}}}}}}'
 
+      # The action hides Claude's messages, so show only the final error.
+      - name: Show why the review didn't finish
+        if: ${{ failure() && steps.claude.outcome == 'failure' }}
+        run: |
+          log="$RUNNER_TEMP/claude-execution-output.json"
+          if [[ -f "$log" ]]; then
+            jq -r '.[] | select(.type == "result" and .is_error) | "Claude stopped with: \(.result // .subtype)"' "$log"
+          fi
+
       - name: Post the result
         env:
           GH_TOKEN: ${{ github.token }}
