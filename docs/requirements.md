@@ -4,6 +4,8 @@
 
 Momo Habits is a local-first iPhone habit tracker with a habit grid, flexible rolling-window targets, sub-habits and Home Screen widgets.
 
+The app is about building habits, not chasing records. Streaks are shown on the detail screen, but the main number is the strength score, which estimates how established a habit is. The app’s numbers should follow what happens to a habit in real life: when you stop doing it, for any reason, it gets weaker. That includes being sick, going on vacation or archiving the habit.
+
 ## Platform and technical constraints
 
 - iPhone only for v1; iPad is not planned; an Apple Watch app is optional and only if v1 turns out well.
@@ -47,7 +49,7 @@ Habits with no target have no score. The grid shows their total number of check-
 
 **Habit properties:** name, color (fixed palette), emoji icon (system emoji keyboard), target. A reminder time is added in phase 5.
 
-**Archive and delete.** Archiving takes a habit off the grid and keeps its history, and it can be brought back. Deleting is only possible from the archived list, after a warning that says how many check-ins will be lost and that it can’t be undone. If the habit counted toward a parent, the app asks whether to keep those check-ins in the parent or delete them everywhere.
+**Archive and delete.** Archiving takes a habit off the grid and keeps its history, and it can be brought back. The days it spent in the archive count like any other days, so days without a check-in lower the score and can end the streak. For example, a daily habit with a score of 80 comes back at about 40 after 30 days in the archive, by the strength score formula above. After bringing it back, you can still check those days if you did the habit. Deleting is only possible from the archived list, after a warning that says how many check-ins will be lost and that it can’t be undone. If the habit counted toward a parent, the app asks whether to keep those check-ins in the parent or delete them everywhere.
 
 **Check-ins per day:** one per day in v1; the data model stores a count so a per-habit multiple-per-day setting can be added later. v1 habits are yes/no; numeric and duration habits (miles, minutes) come later.
 
