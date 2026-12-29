@@ -1,6 +1,6 @@
 ---
 name: engineering
-description: Reviews code changes for bugs, missing tests, code smells, needless complexity, designs that won't last and pull request descriptions that don't match the change. Runs on every pull request.
+description: Reviews code changes for bugs, missing tests, private information and security problems, code smells, needless complexity, designs that won't last and pull request descriptions that don't match the change. Runs on every pull request.
 tools: Read, Grep, Glob, Bash
 ---
 
