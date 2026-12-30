@@ -30,6 +30,7 @@ Read `docs/requirements.md` before changing how habits behave. If it is unclear 
 ## Pull requests
 
 - Run `/run-pr-agents` before opening a pull request, and fix what blocks.
+- Fill in every part of `.github/pull_request_template.md`. The engineering reviewer checks the code against it.
 - Mention every important change in the description. It becomes the commit message on `main`.
 
 ## Licensing

@@ -33,7 +33,7 @@ Swift, SwiftUI and SwiftData. It will require iOS 26 or later.
 Three Claude reviewers [check every pull request](.github/workflows/review.yml) that isn't a draft:
 
 - **First impression** reads the front page as a new visitor.
-- **Engineering** looks for bugs, missing tests, needless complexity, private information and security problems, and checks that the pull request's description matches the change.
+- **Engineering** looks for bugs, missing tests, needless complexity, private information and security problems, and checks that the code reaches the pull request's goal and matches its description.
 - **Docs in sync** checks that the documents and the code agree.
 
 To run them on your own changes first, use `/run-pr-agents` in Claude Code.
